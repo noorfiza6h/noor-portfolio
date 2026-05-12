@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Contact Noor Fiza for WordPress development, digital marketing, e-commerce solutions, frontend development, video editing, and business support."
+  />
+  <title>Contact Me | Noor Fiza Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="/home page/index.html" class="logo" aria-label="Noor Fiza Portfolio">
+        <span class="logo-mark">NF</span>
+        <span>Noor Fiza</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+          <li><a href="/home page/index.html" class="nav-link active">Home</a></li>
+        <li><a href="/About/index.html" class="nav-link">About</a></li>
+        <li><a href="/skill/index.html" class="nav-link">Skills</a></li>
+        <li><a href="/projects/index.html" class="nav-link">Projects</a></li>
+        <li><a href="/services/index.html" class="nav-link">Services</a></li>
+        <li><a href="index.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="https://about.me/noorhameed" target="_blank" class="hire-btn">
+        Hire Me <i class="fa-solid fa-chevron-right"></i>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open mobile menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+  </header> 
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="section-label">GET IN TOUCH</span>
+          <h1>Contact Me</h1>
+          <p>
+            I’m available for WordPress development, digital marketing,
+            e-commerce solutions, video editing, frontend development, and
+            collaboration opportunities. Let’s connect and create something
+            amazing together.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="/contacts/index.html" class="btn btn-primary">
+              Send Message <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            <a href="tel:+923236556906" class="btn btn-outline">
+              Book a Call <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+
+          <div class="hero-mini-cards">
+            <article class="mini-card">
+              <i class="fa-solid fa-bolt"></i>
+              <div>
+                <h3>Quick Response</h3>
+                <p>I reply within 24 hours</p>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <h3>Available for Freelance Work</h3>
+                <p>Open to new projects</p>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <i class="fa-solid fa-star"></i>
+              <div>
+                <h3>Let’s Build Something Great</h3>
+                <p>Your success is my goal</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-image reveal">
+          <div class="circle-lines"></div>
+          <img src="/portfolio design/contact us.png" alt="Noor Fiza working on laptop" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="form-card reveal">
+          <div class="section-heading left">
+            <h2>Send Me a Message</h2>
+            <span></span>
+          </div>
+
+         <form id="contactForm" action="https://formspree.io/f/mojrwkvy" method="POST">
+  <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+  <div class="form-row">
+    <div class="input-group">
+      <i class="fa-regular fa-user"></i>
+      <input type="text" id="name" name="name" placeholder="Full Name" required>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-regular fa-envelope"></i>
+      <input type="email" id="email" name="email" placeholder="Email Address" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="input-group">
+      <i class="fa-solid fa-phone"></i>
+      <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+    </div>
+
+    <div class="input-group">
+      <i class="fa-regular fa-tag"></i>
+      <input type="text" id="subject" name="subject" placeholder="Subject" required>
+    </div>
+  </div>
+
+  <div class="input-group textarea-group">
+    <i class="fa-regular fa-pen-to-square"></i>
+    <textarea id="message" name="message" placeholder="Message" required></textarea>
+  </div>
+
+  <button type="submit" class="submit-btn">
+    Send Message <i class="fa-solid fa-paper-plane"></i>
+  </button>
+
+  <p class="form-status" id="formStatus"></p>
+</form>
+        </div>
+
+        <aside class="info-wrapper reveal">
+          <div class="info-card">
+            <div class="section-heading left">
+              <h2>Contact Information</h2>
+              <span></span>
+            </div>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h3>Email</h3>
+                  <p>noorfiza6h@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <h3>Whatsapp</h3>
+                  <p>+92 3236556906</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h3>Location</h3>
+                  <p>Lahore, Pakistan</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-regular fa-clock"></i>
+                </div>
+                <div>
+                  <h3>Working Hours</h3>
+                  <p>Mon - Sat | 9:00 AM - 7:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-box">
+            <div class="section-heading left">
+              <h2>Let’s Connect on Social Media</h2>
+              <span></span>
+            </div>
+
+            <div class="social-links">
+              <a href="https://www.facebook.com/noorfizahm" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/noorfiza6h/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/noorfiz6h/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.youtube.com/@NoorFiza6h" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Why Contact Me -->
+    <section class="why-section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <h2>Why Contact Me?</h2>
+          <span></span>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon"><i class="fa-solid fa-comment-dots"></i></div>
+            <div>
+              <h3>Project Discussion</h3>
+              <p>Let’s talk about your ideas and project requirements.</p>
+            </div>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+            <div>
+              <h3>Custom Solutions</h3>
+              <p>I provide tailored solutions that fit your business goals.</p>
+            </div>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon"><i class="fa-solid fa-paper-plane"></i></div>
+            <div>
+              <h3>Fast Communication</h3>
+              <p>Clear and quick communication to keep your project on track.</p>
+            </div>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+              <h3>Long-Term Support</h3>
+              <p>Ongoing support even after your project is completed.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Reach -->
+    <section class="reach-section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <h2>What You Can Reach Me For</h2>
+          <span></span>
+        </div>
+
+        <div class="reach-grid">
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-brands fa-wordpress"></i></div>
+            <h3>WordPress Development</h3>
+            <p>Custom websites, themes, plugins & integrations.</p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3>Digital Marketing</h3>
+            <p>SEO, social media, paid ads & content strategy.</p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h3>E-commerce Solutions</h3>
+            <p>Online stores, product listing & optimization.</p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Frontend Development</h3>
+            <p>Responsive, fast & modern HTML, CSS, JavaScript.</p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-solid fa-film"></i></div>
+            <h3>Video Editing</h3>
+            <p>YouTube, social media & promotional videos.</p>
+            <span class="card-line"></span>
+          </article>
+
+          <article class="reach-card reveal">
+            <div class="reach-icon"><i class="fa-solid fa-chart-column"></i></div>
+            <h3>ACCA & Business Support</h3>
+            <p>Accounting, finance & business management.</p>
+            <span class="card-line"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-icon">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+
+          <div class="cta-text">
+            <h2>Have a project in mind?</h2>
+            <p>Let’s work together to bring your ideas to life.</p>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            Let’s Talk <i class="fa-solid fa-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="brand footer-brand" >
+          <span  class="logo-mark" >NF</span>
+          <span class="brand-name">Noor Fiza</span>
+        </a>
+        <p>
+          Helping businesses grow online with creative solutions in web development,
+          digital marketing, e-commerce, and video editing.
+        </p>
+
+        <div class="social-links">
+          <a href="https://www.facebook.com/noorfizahm" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/noorfiza6h/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/noorfiz6h/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@NoorFiza6h" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <div class="footer-link-columns">
+          <ul>
+            <li><a href="/home page/index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="/About/index.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+          </ul>
+          <ul>
+            <li><a href="/projects/index.html"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="/services/index.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="/contacts/index.html-"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+      </div> 
+
+      <div class="footer-contact">
+        <h3>Contact Info</h3>
+        <ul class="gap">
+          <li><i class="fa-regular fa-envelope"></i> noorfiza6h@gnail.com</li>
+          <li><i class="fa-solid fa-phone"></i> +92 3236556906</li>
+          <li><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</li>
+        </ul>
+      </div>
+
+      <div class="footer-cta">
+        <h3>Let's Work Together</h3>
+        <p>Have a project in mind? I'd love to hear about it.</p>
+        <a href="/contacts/index.html" class="btn btn-primary">
+          Let's Work Together <i class="fa-solid fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Noor Fiza. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
